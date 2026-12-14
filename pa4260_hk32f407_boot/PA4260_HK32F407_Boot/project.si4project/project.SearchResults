@@ -1,0 +1,6 @@
+---- SystemInit Matches (5 in 3 files) ----
+main in main.c (SRC) :        this is done through SystemInit() function which is called from startup
+main in main.c (SRC) :        To reconfigure the default setting of SystemInit() function, refer to
+main in main.c (SRC) :     SystemInit();
+system_hk32f4xx.c (SRC) line 127 : void SystemInit(void)
+system_hk32f4xx.h (INC) line 98 : extern void SystemInit(void);
